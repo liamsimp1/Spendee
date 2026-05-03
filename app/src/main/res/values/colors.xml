@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6C63FF</color>
+    <color name="purple_dark">#8B85FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_15">#26FFFFFF</color>
+    <color name="background_gray">#F5F5F8</color>
+    <color name="dark_text">#1A1A2E</color>
+    <color name="gray_text">#9999AA</color>
+    <color name="expense_red">#E53935</color>
+    <color name="income_green">#43A047</color>
+</resources>

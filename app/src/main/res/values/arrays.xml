@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pocket_array">
+        <item>Bulanan</item>
+        <item>Tabungan</item>
+        <item>Dana Darurat</item>
+        <item>Liburan</item>
+        <item>Investasi</item>
+    </string-array>
+
+    <string-array name="category_array">
+        <item>Belanja</item>
+        <item>Makan dan Minum</item>
+        <item>Transportasi</item>
+        <item>Tagihan</item>
+        <item>Kesehatan</item>
+        <item>Hiburan</item>
+        <item>Pendidikan</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
